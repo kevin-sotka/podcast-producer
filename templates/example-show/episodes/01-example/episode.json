@@ -1,0 +1,33 @@
+{
+  "slug": "01-example",
+  "number": 1,
+  "title": "The Example Story",
+  "subtitle": "A subtitle that fits on two lines",
+  "next": "Next: Episode 2 · Another Story",
+  "story_audio": "story.mp3",
+  "story_text": "story.md",
+  "sources_text": "Well, that's the story. Today's sources include... The First Book, by A. Author. And The Daily Paper's archive.",
+  "credits": ["Photos: Wikimedia Commons, public domain"],
+  "scenes": [
+    {"type": "showopen", "at": 0, "src": "hero.jpg"},
+    {"type": "lower", "layer": "over", "at": "true stories told", "until": "ten minutes.", "name": "My Show", "role": "A new story every week"},
+    {"type": "title", "at": "Here's this week's story", "src": "hero.jpg"},
+
+    {"type": "photo", "at": "First words of the paragraph this photo goes with", "src": "photo-1.jpg",
+     "credit": "What it is, year · where it's from", "kb": [[1.0, 50, 50], [1.08, 50, 40]]},
+    {"type": "lower", "layer": "over", "at": "a person's name", "until": "end of that sentence.", "name": "A Person", "role": "Who they were · year"},
+    {"type": "chapter", "min": 4, "at": "The First Chapter Heading", "num": "I", "title": "The First Chapter Heading", "src": "photo-1.jpg"},
+    {"type": "quote", "at": "Start of a line worth showing", "src": "photo-1.jpg", "text": "The full line, word for word as it is spoken."},
+    {"type": "stat", "layer": "over", "at": "a striking number", "until": "end of that thought", "big": "265 tons", "small": "what the number measures"},
+    {"type": "list", "at": "the start of a spoken list", "src": "photo-1.jpg", "heading": "What they made",
+     "items": [{"at": "first thing,", "t": "First thing"}, {"at": "second thing,", "t": "Second thing"}]},
+    {"type": "finale", "at": "First words of the closing paragraph", "src": "hero.jpg",
+     "line": {"at": "the last line", "t": "The last line, on screen."}},
+
+    {"type": "sources", "at": "Well, that's the story", "src": "photo-1.jpg",
+     "items": [{"at": "The First Book", "t": "The First Book", "by": "A. Author"},
+               {"at": "The Daily Paper's", "t": "Archive", "by": "The Daily Paper"}],
+     "more": "Full source list at example.com"},
+    {"type": "endcard", "at": "is a production of", "src": "hero.jpg"}
+  ]
+}

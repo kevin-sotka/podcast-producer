@@ -1,0 +1,38 @@
+{
+  "name": "My Show",
+  "fps": 24,
+  "music": "audio/theme.mp3",
+  "intro": {
+    "audio": "audio/intro.mp3",
+    "text": "Welcome to My Show, true stories told in about ten minutes. Here's this week's story."
+  },
+  "outro": [
+    {"key": "sources", "audio": "{episode}/narration/sources-outro.mp3", "text": "{episode.sources_text}", "optional": true},
+    {"key": "outro", "audio": "audio/outro.mp3",
+     "text": "My Show is a production of Example Studio. Theme music by Someone Great. See you next week."}
+  ],
+  "mix": {
+    "bed": 0.4,
+    "intro_full_until": 11,
+    "intro_alone": 6,
+    "story_after_fade": 3,
+    "fade_into_story": 10,
+    "bed_under_last_sentences": 2,
+    "between_hold": 4,
+    "end_hold": 2,
+    "end_fade": 6
+  },
+  "brand": {
+    "episode_label": "Episode",
+    "logo": "brand/logo.png",
+    "tagline": "True stories, told well",
+    "font": "\"Times New Roman\", Times, Georgia, serif",
+    "palette": {"bg": "#0a0a0a", "ink": "#f4f1ea", "ink_dim": "#b9b3a7", "accent": "#c2a14d", "accent_hi": "#e3c470", "accent_dim": "#8c7634", "alert": "#b5332a"},
+    "endcard_headline": "Thanks for listening.",
+    "endcard_lines": ["Listen on **Apple Podcasts** · **Spotify** · **YouTube**", "More at **example.com**"]
+  },
+  "first_chapter": "Welcome",
+  "last_chapter": "Sources & credits",
+  "spelling_fixes": {"root": "route"},
+  "credits": ["Theme music: Someone Great", "An Example Studio production · example.com"]
+}

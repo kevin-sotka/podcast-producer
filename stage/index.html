@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Podcast video stage</title>
+<link rel="stylesheet" href="stage.css">
+</head>
+<body>
+<!-- 1920x1080 stage. render.py drives it with window.seek(seconds); open it in a
+     browser with render.py --serve to look at one moment, or &play=1 to scrub. -->
+<div id="stage">
+  <div id="bg"></div>
+  <div id="over"></div>
+  <div id="vignette"></div>
+  <canvas id="grain" width="480" height="270"></canvas>
+
+  <div id="bug">
+    <div class="lantern"><img src="" alt=""><div class="glow"></div></div>
+    <div class="bugtext"><div class="show"></div><div class="tale"></div></div>
+  </div>
+  <div id="chapterTag"></div>
+
+  <div id="captions"><div class="cue"></div></div>
+
+  <div id="rail">
+    <div class="track"><div class="done"></div></div>
+    <div class="stations"></div>
+    <svg class="engine" viewBox="0 0 64 32"><path d="M4 26h52v-4h4v-6H50V8h-6v8H30V6h-8v4h-6v6H8v-4H4z" fill="currentColor"/><circle cx="14" cy="28" r="4" fill="currentColor"/><circle cx="30" cy="28" r="4" fill="currentColor"/><circle cx="46" cy="28" r="4" fill="currentColor"/></svg>
+  </div>
+</div>
+<script src="stage.js"></script>
+</body>
+</html>
