@@ -53,3 +53,6 @@ chapter title cards and animated explainers (in the spirit of *Fall of Civilizat
 History TV*, *Historia Civilis*), narration that works with eyes closed (*Biographics*),
 uploaded captions and chapters (YouTube's podcast guidance), and audiogram-style burned-in
 captions for platforms without caption upload (Spotify).
+
+## License
+MIT. See [LICENSE](LICENSE).
